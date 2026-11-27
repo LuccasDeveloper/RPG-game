@@ -1,0 +1,84 @@
+:root {
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-body: 'Lora', Georgia, serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: #09090b;
+  color: #dfd8cb;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp pixel-art canvas scaling */
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Subtle gothic dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d0d10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2c2926;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #463e37;
+}
+
+/* Dark Fantasy Gothic Panel — crisp riveted bronze corner accents & subtle inner stone bevel */
+.gothic-panel {
+  position: relative;
+  box-shadow:
+    inset 0 1px 0 rgba(214, 186, 138, 0.14),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.72),
+    0 6px 20px rgba(0, 0, 0, 0.6);
+}
+
+.gothic-panel::before,
+.gothic-panel::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  width: 7px;
+  height: 7px;
+  border-color: rgba(180, 146, 94, 0.55);
+  border-style: solid;
+}
+
+.gothic-panel::before {
+  top: -1px;
+  left: -1px;
+  border-width: 1px 0 0 1px;
+}
+
+.gothic-panel::after {
+  bottom: -1px;
+  right: -1px;
+  border-width: 0 1px 1px 0;
+}
+

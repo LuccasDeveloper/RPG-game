@@ -1,0 +1,8 @@
+{
+  "name": "ASHEN REALMS",
+  "description": "RPG de ação dark fantasy 2D em Pixel Art construído com Phaser 3, React e TypeScript. Explore as ruínas de Ashenfall, enfrente criaturas amaldiçoadas e desvende a Ruína Cinzenta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
